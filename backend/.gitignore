@@ -1,0 +1,33 @@
+
+# Secrets
+.env
+.env.*
+!.env.example
+**/.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Generated ML artifacts
+backend/artifacts/*.joblib
+backend/artifacts/*.pkl
+artifacts/*.joblib
+
+# Frontend dependencies and build
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

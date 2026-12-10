@@ -1,0 +1,46 @@
+
+# Secrets
+.env
+.env.*
+!.env.example
+**/.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Generated ML artifacts
+backend/artifacts/*.joblib
+backend/artifacts/*.pkl
+artifacts/*.joblib
+
+# Frontend dependencies and build
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+
+# Temporary project files
+_temp.svg
+%PYFIX%
+Navbar_fix.py
+_vite.err
+build_out.txt
+navbar_*.txt
+*.bak
+
+# Ignore accidental root-level npm lockfile
+/package-lock.json

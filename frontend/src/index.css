@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --bg: #0a0a0f; }
+body { font-family: 'Inter', sans-serif; background: #0a0a0f; }
+
+.glass { background: rgba(255,255,255,0.04); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.08); }
+.movie-card { transition: transform .3s ease, box-shadow .3s ease; }
+.movie-card:hover { transform: translateY(-6px) scale(1.02); box-shadow: 0 20px 40px rgba(229,9,20,.25); }
+.fallback-poster { background: linear-gradient(135deg,#1a1a26,#24243a); display:flex; align-items:center; justify-content:center; }
+
+select, option { background-color: #17171D; color: #F5F5F5; }
+select option:hover, select option:focus, select option:checked { background-color: #e50914; color: #ffffff; }
+
+.poster-wrapper img { display: block; }
+
